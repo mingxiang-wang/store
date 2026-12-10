@@ -1,0 +1,270 @@
+[
+  {
+    "id": "wash-01",
+    "name": "台灣三洋SANLUX 乾衣機 7.5kg SD-85UA 機械式 不銹鋼轉筒",
+    "category": "洗衣家電",
+    "price": 8500,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0266353_sanlux-75kg-sd-85ua-.png",
+    "desc": "PTC半導體自動溫控裝置，冷風、熱風兩種乾衣行程，兩段溫度自動調節裝置",
+    "detailText": "7.5 公斤乾衣容量搭配不銹鋼轉筒與機械式旋鈕，操作直覺好上手，遇到陰雨天或冬季潮濕也能快速把衣物烘乾。",
+    "specs": [
+      "機種/型號：SD-85UA",
+      "保固：原廠全機 1 年保固(依原廠為主)",
+      "外型尺寸(mm)：寬660x深590x高740"
+    ],
+    "detailImages": [
+      "https://sanlux.com.tw/storage/app/media/home%20banner/20210518%E4%B9%BE%E8%A1%A3%E6%A9%9F%E7%B6%B2%E9%A0%81.jpg"
+    ],
+"specRows": [
+      ["機種/型號", "機種/型號", "SD-85UA"],
+      ["顏色", "顏色", "白(W)"],
+      ["外觀尺寸(mm)", "外型尺寸(mm)", "寬660x深590x高740"],
+      ["包裝箱尺寸(mm)", "包裝箱尺寸(mm)", "寬711x深778x高852"],
+      ["容量", "容量", "7.5kg"],
+      ["消費電力", "消費電力", "1420W"],
+      ["溫度調節", "溫度調節", "強、弱、冷風三段控制"],
+      ["定時開關", "定時開關", "冷風50分 熱、溫風180分"],
+      ["發熱體", "發熱體", "PTC半導體"],
+      ["控溫方式", "控溫方式", "PTC自動"],
+      ["轉筒材質", "轉筒材質", "SUS430不鏽鋼板"],
+      ["行程", "行程", "強、弱、冷風"],
+      ["安全強化玻璃", "安全強化玻璃", "─"],
+      ["安裝方式", "安裝方式", "地"],
+      ["吸氣方式", "吸氣方式", "前方"],
+      ["排氣方式", "排氣方式", "後方"],
+      ["棉絮濾網", "棉絮濾網", "分解式"],
+      ["吸氣濾網", "吸氣濾網", "分解式"]
+    ]
+  },
+  {
+    "id": "fri-01",
+    "name": "CHIMEI奇美 UR-A218VB 一級能效變頻雙門電冰箱 ",
+    "category": "冰箱",
+    "price": 14200,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0363237_chimei-ur-a218vb-_600.png",
+    "desc": "Ag銀離子除菌，強效抑菌 長保新鮮，銀離子除菌氣流循環滿室，保持空氣清新衛生，避免滋生細菌",
+    "detailText": "變頻雙門冰箱搭配 Ag 銀離子除菌與一級能效，兼顧食材保鮮與日常用電成本，適合小家庭、租屋處與廚房空間使用。",
+    "specs": [
+      "機種/型號：UR-A218VB",
+      "保固：原廠全機 1 年保固(依原廠為主)",
+      "外型尺寸(mm)：寬548x深565x高1465"
+    ],
+    "detailImages": [
+      "https://electronics.chimei.com.tw/files/series/refrigerator/double-doors/UR-A218VB/760x371px_54.8cm%E7%AA%84%E6%A9%9F%E8%BA%AB%E8%A8%AD%E8%A8%88.png",
+      "https://electronics.chimei.com.tw/files/series/refrigerator/double-doors/UR-A218VB/760x371px_Ag%E9%8A%80%E9%9B%A2%E5%AD%90%E9%99%A4%E8%8F%8C.png",
+      "https://electronics.chimei.com.tw/files/series/refrigerator/double-doors/UR-A218VB/760x371px_%E7%9B%B4%E6%B5%81%E8%AE%8A%E9%A0%BB%E7%AF%80%E8%83%BD%E7%A7%91%E6%8A%80.png"
+    ],
+    "specRows": [
+      ["型號", "型號", "UR-A218VB"],
+      ["有效容積", "有效容積", "218L"],
+      ["色彩", "色彩", "冰鑽白"],
+      ["年耗電量", "年耗電量(度)", "252"],
+      ["外觀尺寸", "高 x 寬 x 深", "1465*548*565mm"],
+      ["各室容量", "冷藏室", "161L"],
+      ["", "冷凍室", "57L"],
+      ["電源", "電源", "AC110V/60Hz"],
+      ["節能", "ECO +智慧節能", "✓"],
+      ["", "能源效率1級", "✓"],
+      ["", "節能標章", "✓"],
+      ["", "R600a 新環保冷媒", "✓"],
+      ["", "變頻", "✓"],
+      ["", "LED照明", "✓"],
+      ["健康", "超廣角立體冷流", "✓"],
+      ["", "Ag銀除菌", "✓"],
+      ["保固", "保固", "全機 1 年、壓縮機 3 年保固(依原廠為主)"]
+    ]
+  },
+  {
+    "id": "tv-02",
+    "name": "台灣三洋 SANLUX LED顯示器 SMT-43KT5",
+    "category": "電視影音",
+    "price": 11200,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0266468_-sanlux-led-smt-43kt5-_600.png",
+    "desc": "台灣生產製造/HDMI輸入/USB端口/具有USB埠PVR/時移錄製功能-30分鐘/全機3年保固",
+    "detailText": "43 吋 LED 顯示器，台灣製造，內建 HDMI 與 USB 端子並支援 USB 時移錄製功能，接機上盒或追劇看電視都很方便。",
+    "specs": [
+      "機種/型號：SMT-43KT5",
+      "保固：原廠全機 3 年保固(依原廠為主)",
+      "外型尺寸(mm)：寬969x深205x高614(含底座)"
+    ],
+    "detailImages": [
+      "https://www.sanyo.com.tw/storage/app/media/smt-43kt5.png"
+    ],
+"specRows": [
+      ["顯示器規格", "型號", "SMT- 43KT5"],
+      ["", "面板解析度", "1920x1080"],
+      ["", "面板", "IPS面板"],
+      ["", "螢幕尺寸", "43型"],
+      ["", "可視畫面對角尺寸(mm)", "1080"],
+      ["", "色彩處理 (色階)", "8bit"],
+      ["", "反應時間", "8(ms)GTG"],
+      ["", "水平可視角度", "178度"],
+      ["影像功能", "影像模式", "自然、亮麗、柔和、自訂"],
+      ["音效功能", "喇叭", "10W+10W"],
+      ["", "聲音模式", "標準、音樂、電影、運動、自訂"],
+      ["", "光纖聲音輸出", "PCM/自動/關"],
+      ["端子", "影音輸入", "1組(RCA端子)"],
+      ["", "色差輸入", "1組(3.5Ф色差轉接線)"],
+      ["", "色差聲音輸入", "1組(與影音輸入R/L共用同端口)"],
+      ["", "HDMI輸入", "3組"],
+      ["", "USB輸入", "1組"],
+      ["", "D-Sub輸入", "1組(附3.5Φ聲音輸出)"],
+      ["", "S/PDIF數位音訊輸出", "1組(同軸)"],
+      ["", "耳機聲音輸出", "1組"],
+      ["裝置", "遙控器", "Yes"],
+      ["", "視訊盒", "需另購 (STU-KT1)"],
+      ["", "最大消耗功率W", "75W"],
+      ["", "外觀尺寸(W/D/H)(含底座) mm", "955/238/623"],
+      ["", "外觀尺寸(W/D/H)(不含底座) mm", "955x83x561"],
+      ["", "腳座尺寸(W/H) mm", "838/238"],
+      ["", "壁掛孔距 mm", "200x200"],
+      ["", "淨重 kg", "約 6.1"]
+    ]
+  },
+  {
+    "id": "wash-02",
+    "name": "聲寶PICO PURE 變頻 ES-L17DP(R1) 17KG 變頻洗衣機",
+    "category": "洗衣家電",
+    "price": 21000,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0473911_pico-pure-es-l17dpr1.png",
+    "desc": "17KG 大容量，變頻馬達，台灣製造",
+    "detailText": "PICO PURE+除菌、防霉、脫臭<br>超震波洗淨、SPA噴淋洗清<br>自動槽洗淨、三種槽洗淨方式<br>側控式操作<br>AIE智慧洗淨<br>漩勁軸心水流<br>全平面緩降玻璃上蓋<br>晶鑽抗菌不鏽鋼內槽<br>雙隱藏式棉絮過濾盒<br>兒童安全鎖設計<br>便利照明燈<br>4-24小時預約洗衣<br>六段水位選擇",
+    "specs": [
+      "機種/型號：ES-L17DP(R1)",
+      "最大洗衣重量：17KG",
+      "型式：變頻",
+      "顏色：玫瑰金",
+      "機體尺寸(寬*高*深 mm)：640*1050*695",
+      "產地：台灣"
+    ],
+    "detailImages": ["https://www.sampo.com.tw/upload/product/21_6386995504164739042.jpg",
+    "https://www.sampo.com.tw/upload/product/21_6386995504151600801.jpg",
+    "https://www.sampo.com.tw/upload/product/21_6386995504172478693.jpg"
+    ],
+    "specRows": [
+      ["基本規格", "型號", "ES-L17DP(R1)"],
+      ["", "最大洗衣重量(KG)", "17KG"],
+      ["", "型式", "變頻"],
+      ["", "顏色", "玫瑰金"],
+      ["尺寸與重量", "機體尺寸(寬*高*深 mm)", "640*1050*695"],
+      ["", "外包裝尺寸(寬*高*深 mm)", "694*1122*735"],
+      ["", "開蓋後的尺寸(寬*高*深mm)", ""],
+      ["", "重量(Kg)", "55kg"],
+      ["其他", "國際條碼", "4718060323132"],
+      ["", "產地", "台灣"]
+    ]
+  },
+  {
+    "id": "tv-03",
+    "name": "SAMPO 聲寶65吋 MINI LED 4K 120Hz AI新轟天雷GoogleTV連網智慧顯示器 QM-65MIW4210",
+    "category": "電視影音",
+    "price": 21000,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0445723_sampo-65-mini-led-4k-120hz-aigoogletv-qm-65miw4210.png",
+    "desc": "4K UHD Smart LED (Google TV 5.0)",
+    "detailText": "4K UHD Smart LED (Google TV 5.0)<br>AI優畫技術AI影像自動優畫NNSR Technilogy<br>AI人臉優畫<br>立體景深強畫<br>物件辨識優畫、場景檢測優畫<br>Mini QLED 量子點高色域<br>全陣列直下式分區控光<br>2.1聲道50W (15W*2+20W低音)<br>",
+    "specs": [
+      "新轟天雷音效技術",
+      "Dolby Atmos 杜比全景聲",
+      "Dolby Vision 杜比視界",
+      "MEMC動態流暢",
+      "120Hz刷新率",
+      "AI智慧語音 (Google Assistant)",
+      "遠場語音（直接講，免按遙控器）",
+      "Google Play應用商城",
+      "Chromecast",
+      "iOS智慧傳屏",
+      "GameMode",
+      "HDMI 2.1、eARC、ALLM、VRR",
+      "雙頻Wifi(2.4G、5G)",
+      "無線藍芽(5.3)"
+    ],
+    "detailImages": ["https://www.sampo.com.tw/upload/product/226_6391020576697314361.jpg",
+    "https://www.sampo.com.tw/upload/product/226_6391020576761376972.jpg",
+    "https://www.sampo.com.tw/upload/product/226_6391020576877001664.jpg"
+    ],
+"specRows": [
+      ["基本規格", "系列", "AI Mini QLED 系列"],
+      ["", "機型名稱", "QM-65MIW4210 / QM-55MIW4210"],
+      ["", "螢幕尺寸", "65\" / 55\""],
+      ["", "解析度 / 頻率", "UHD (3840 x 2160) / 120Hz"],
+      ["", "面板技術 / 背光源", "全陣列直下式分區控光"],
+      ["畫質與音效", "高動態範圍畫質", "杜比視界 (Dolby Vision)、HDR 10、HLG"],
+      ["", "色域表現", "量子點 DCI-P3 95%"],
+      ["", "喇叭輸出功率", "2.1聲道 50W (2*15W+20W)"],
+      ["", "音效認證", "新轟天雷3D音效、Dolby Atmos 杜比全景聲"],
+      ["智慧與遊戲", "作業系統", "Google TV 5.0"],
+      ["", "語音搜尋", "Google 語音助理 / 遠場語音"],
+      ["", "智慧傳屏", "Chromecast / iOS"],
+      ["", "遊戲強化", "VRR (120Hz)、ALLM、HDMI 2.1、eARC"],
+      ["連接與其他", "無線網路 / 藍牙", "雙頻 2.4G / 5G、BT 5.3"],
+      ["", "HDMI / USB 端子", "HDMI 2.1 x 2 + 2.0 x 1、USB2.0x1 / USB3.0x1"],
+      ["", "額定電壓 / 頻率", "110V 50Hz / 60Hz"],
+      ["", "重量", "65吋 23.5kg / 55吋 16.6kg"]
+    ]
+  },
+  {
+    "id": "fri-02",
+    "name": "台灣三洋SANLUX 冷藏展示櫃 SRM-410RA",
+    "category": "冰箱",
+    "price": 23500,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0372542_-sanlux-srm-410ra.png",
+    "desc": "400L 大容量、冷度可調整 +2°C ~ +8°C、雙層防霧強化玻璃門、內部 LED 照明燈",
+    "detailText": "400L 營業用冷藏展示櫃，具備雙層防霧強化玻璃門與除霧電熱膜設計、自動循環系統不結冰球，搭配 5 片多段式可調網棚、內部 LED 照明、溫度異常警示聲光提醒與前後移動式腳輪，飲料及商品展示冷藏都方便。",
+    "specs": [
+      "機種/型號：SRM-410RA",
+      "總內容積：400L",
+      "庫內溫度：+2°C ~ +8°C（可調整）",
+      "外型尺寸(mm)：寬616 x 深743 x 高1796",
+      "儲存能力：355c.c.易開罐x245罐 / 1250c.c.寶特瓶x18瓶",
+      "附屬品：網棚5片（可多段調節）"
+    ],
+    "detailImages": ["https://www.sanyo.com.tw/storage/app/media/SRM-410RA_SRM-310RA%E5%86%B7%E8%97%8F%E6%AB%83%E7%B6%B2%E9%A0%81-1.jpg"],
+    "specRows": [
+      ["型號", "型號", "SRM-410RA"],
+      ["外型尺寸", "尺寸(mm) 寬x深x高", "616x743x1796"],
+      ["外箱", "總內容積", "400L"],
+      ["", "儲存能力", "355c.c.易開罐x245罐 / 1250c.c.寶特瓶x18瓶"],
+      ["", "門扉", "透明印刷、除霧電熱膜、強化玻璃門"],
+      ["冷凍循環", "壓縮機", "單相110V/185W"],
+      ["", "冷凝器", "散熱片+鋁管、強制循環直流馬達"],
+      ["", "蒸發器", "散熱片+銅管"],
+      ["", "除霜方式", "電子式自動除霜"],
+      ["", "消耗電力", "123Kwh/月"],
+      ["冷媒", "冷媒 / 冷媒量(g)", "R134a / 135g"],
+      ["性能", "庫內溫度", "+2°C ~ +8°C(可調整)"],
+      ["附屬品", "網棚", "網棚5片(可多段調節)"]
+    ]
+  },
+{
+    "id": "wash-03",
+    "name": "禾聯 10KG WIFI 智慧滾筒式洗衣機 HWM-C1073V",
+    "category": "洗衣家電",
+    "price": 16900,
+    "image": "https://nopcommercenpstoreprod.blob.core.windows.net/images-thumbs/0363236_-10kg-wifi-hwm-c1073v_600.jpeg",
+    "desc": "10KG 滾筒式變頻洗衣機、WIFI 智能聯網、BLDC 變頻馬達、高溫蒸氣洗與 6 段溫水洗衣",
+    "detailText": "10KG WIFI 智慧滾筒式變頻洗衣機，搭載 BLDC 變頻馬達與 LED 控制面板，支援 WIFI 智能聯網、15 大洗衣行程、6 段溫水洗衣、高溫蒸氣洗、空氣洗與高溫槽洗淨功能。",
+    "specs": [
+      "HWM-C1073V",
+      "WIFI智能聯網",
+      "高溫槽洗淨",
+      "15大洗衣行程",
+      "6段溫水洗衣",
+      "LED控制面板",
+      "BLDC變頻馬達",
+      "高溫蒸氣洗"
+    ],
+    "detailImages": ["https://img.dcity.com.tw/home/ecimage/17023202608180007-01--qvgsfguc8.jpg"],
+    "specRows": [
+      ["基本規格", "型號", "HWM-C1073V"],
+      ["", "最大洗衣/脫水量", "10kg"],
+      ["", "最大乾衣量", "6kg"],
+      ["", "機體尺寸(mm)", "寬600*高850*深635"],
+      ["", "機體重量", "70kg"],
+      ["電力與用水", "標準電壓", "110V/60Hz"],
+      ["", "消耗功率", "洗衣1100W / 烘衣1350W"],
+      ["", "標準水量", "70-75L"],
+      ["功能特色", "馬達與聯網", "BLDC 變頻馬達、WIFI 智能聯網"],
+      ["", "洗烘行程", "15大洗衣行程、6段溫水洗衣、高溫蒸氣洗、空氣洗、高溫槽洗淨"]
+    ]
+  }
+]
