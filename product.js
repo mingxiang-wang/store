@@ -53,8 +53,8 @@ const detailImagesHtml = (item.detailImages || [])
         <p class="fs-4 fw-bold text-primary">NT$ ${Number(item.price).toLocaleString()}</p>
         <p>${item.desc}</p>
         <ul class="ps-3">${specsList}</ul>
-        <a href="https://line.me/ti/p/372sowny" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">
-        加 LINE 詳談
+        <a href="https://line.me/R/ti/p/@372sowny" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">
+        加官方 LINE 詳談
         </a>
       </div>
     </div>
